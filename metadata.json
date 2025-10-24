@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Thumbnail",
+  "description": "Um aplicativo de IA para gerar thumbnails automáticas para múltiplas plataformas a partir de imagens, texto descritivo e parâmetros visuais.",
+  "requestFramePermissions": []
+}
